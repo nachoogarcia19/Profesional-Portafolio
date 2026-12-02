@@ -1,0 +1,1 @@
+Sube index.html, retrato.jpg y CV_Ignacio_Garcia_Lopez.pdf a la raíz del repositorio de GitHub Pages. Settings > Pages > Deploy from a branch > main / (root). Antes de publicar testimonios, confirma consentimiento específico y normas del centro.
